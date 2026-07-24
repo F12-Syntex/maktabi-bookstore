@@ -1,0 +1,90 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Schibsted Grotesk', system-ui, -apple-system, sans-serif;
+  color: #141412;
+  background: #fafaf7;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+a {
+  color: #14503c;
+  text-decoration: none;
+}
+a:hover {
+  color: #0f3c2d;
+  text-decoration: underline;
+}
+
+input,
+select,
+button,
+textarea {
+  font-family: inherit;
+}
+
+::placeholder {
+  color: #a8a49a;
+}
+
+button {
+  cursor: pointer;
+}
+
+svg {
+  display: block;
+}
+
+/* Thin scrollbar (desktop content) */
+.thin::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+.thin::-webkit-scrollbar-thumb {
+  background: #e2e0d8;
+  border-radius: 8px;
+}
+
+/* Hidden scrollbar (phone surfaces) */
+.noscroll::-webkit-scrollbar {
+  display: none;
+}
+.noscroll {
+  scrollbar-width: none;
+}
+
+@keyframes scanmove {
+  0% {
+    top: 14%;
+  }
+  50% {
+    top: 82%;
+  }
+  100% {
+    top: 14%;
+  }
+}
+
+/* Cover hover lift */
+.cover-lift {
+  transition: transform 0.2s ease;
+}
+.cover-lift:hover {
+  transform: translateY(-5px);
+}
+
+/* Reserve scrollbar gutter so sticky header/actions don't shift on overflow change */
+.app-scroll {
+  scrollbar-gutter: stable;
+}
